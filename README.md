@@ -1,6 +1,6 @@
 <br>
 
-<h3 align="center">developer ✦ designer</h3>
+<h3 align="center">designer ✦ developer</h3>
 
 <br>
 <br>
